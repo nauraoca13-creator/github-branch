@@ -1,2 +1,1 @@
-# github-branch
-Hello, i'm nauraajisaputri from main branch.
+Hello, i'm nauraajisaputri from feature/a branch.
